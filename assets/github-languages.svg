@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" fill="none" role="img" aria-label="Most used languages: Python 57.2%, TypeScript 17.2%, Java 9.4%, HTML 7.7%, JavaScript 3.8%, CSS 2.1%, Vue 1.2%, Other 1.5%">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" fill="none" role="img" aria-label="Most used languages: Python 57.3%, TypeScript 17.1%, Java 9.4%, HTML 7.6%, JavaScript 3.8%, CSS 2.1%, Vue 1.2%, Other 1.5%">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1f3a"/>
@@ -18,33 +18,33 @@
   <circle cx="180" cy="170" r="150" fill="url(#glow)"/>
   <circle cx="180" cy="170" r="108" stroke="#17396a" stroke-width="34"/>
   <g transform="rotate(-90 180 170)">
-    <circle cx="180" cy="170" r="108" stroke="#4ea8ff" stroke-width="34" stroke-dasharray="385.97 292.61" stroke-dashoffset="0.00"/>
-    <circle cx="180" cy="170" r="108" stroke="#2f81f7" stroke-width="34" stroke-dasharray="114.77 563.81" stroke-dashoffset="-387.97"/>
-    <circle cx="180" cy="170" r="108" stroke="#9fd0ff" stroke-width="34" stroke-dasharray="61.62 616.97" stroke-dashoffset="-504.75"/>
-    <circle cx="180" cy="170" r="108" stroke="#1d5fc2" stroke-width="34" stroke-dasharray="49.98 628.61" stroke-dashoffset="-568.37"/>
-    <circle cx="180" cy="170" r="108" stroke="#62d2ff" stroke-width="34" stroke-dasharray="23.78 654.80" stroke-dashoffset="-620.34"/>
-    <circle cx="180" cy="170" r="108" stroke="#5b7fd6" stroke-width="34" stroke-dasharray="12.09 666.50" stroke-dashoffset="-646.12"/>
-    <circle cx="180" cy="170" r="108" stroke="#c9e4ff" stroke-width="34" stroke-dasharray="6.34 672.24" stroke-dashoffset="-660.21"/>
-    <circle cx="180" cy="170" r="108" stroke="#3a6596" stroke-width="34" stroke-dasharray="8.03 670.55" stroke-dashoffset="-668.55"/>
+    <circle cx="180" cy="170" r="108" stroke="#4ea8ff" stroke-width="34" stroke-dasharray="386.96 291.63" stroke-dashoffset="0.00"/>
+    <circle cx="180" cy="170" r="108" stroke="#2f81f7" stroke-width="34" stroke-dasharray="114.10 564.48" stroke-dashoffset="-388.96"/>
+    <circle cx="180" cy="170" r="108" stroke="#9fd0ff" stroke-width="34" stroke-dasharray="61.61 616.98" stroke-dashoffset="-505.06"/>
+    <circle cx="180" cy="170" r="108" stroke="#1d5fc2" stroke-width="34" stroke-dasharray="49.68 628.91" stroke-dashoffset="-568.67"/>
+    <circle cx="180" cy="170" r="108" stroke="#62d2ff" stroke-width="34" stroke-dasharray="23.63 654.95" stroke-dashoffset="-620.34"/>
+    <circle cx="180" cy="170" r="108" stroke="#5b7fd6" stroke-width="34" stroke-dasharray="12.01 666.58" stroke-dashoffset="-645.97"/>
+    <circle cx="180" cy="170" r="108" stroke="#c9e4ff" stroke-width="34" stroke-dasharray="6.29 672.29" stroke-dashoffset="-659.98"/>
+    <circle cx="180" cy="170" r="108" stroke="#3a6596" stroke-width="34" stroke-dasharray="8.31 670.27" stroke-dashoffset="-668.27"/>
   </g>
   <circle cx="180" cy="170" r="83" stroke="#4ea8ff" stroke-opacity="0.25" stroke-dasharray="2 6"/>
   <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
-  <text x="180" y="166" font-size="34" font-weight="700" fill="#e6f1ff" text-anchor="middle">19</text>
+  <text x="180" y="166" font-size="34" font-weight="700" fill="#e6f1ff" text-anchor="middle">20</text>
   <text x="180" y="192" font-size="14" fill="#8fb3d9" text-anchor="middle" letter-spacing="1">REPOSITORIES</text>
   <text x="370" y="62" font-size="28" font-weight="700" fill="#e6f1ff">Most Used Languages</text>
   <rect x="370" y="78" width="440" height="4" rx="2" fill="url(#rule)"/>
   <circle cx="377" cy="130" r="7" fill="#4ea8ff"/>
   <text x="394" y="136" font-size="18" fill="#e6f1ff">Python</text>
-  <text x="582" y="136" font-size="17" fill="#a8d4ff" text-anchor="end">57.2%</text>
+  <text x="582" y="136" font-size="17" fill="#a8d4ff" text-anchor="end">57.3%</text>
   <circle cx="377" cy="176" r="7" fill="#2f81f7"/>
   <text x="394" y="182" font-size="18" fill="#e6f1ff">TypeScript</text>
-  <text x="582" y="182" font-size="17" fill="#a8d4ff" text-anchor="end">17.2%</text>
+  <text x="582" y="182" font-size="17" fill="#a8d4ff" text-anchor="end">17.1%</text>
   <circle cx="377" cy="222" r="7" fill="#9fd0ff"/>
   <text x="394" y="228" font-size="18" fill="#e6f1ff">Java</text>
   <text x="582" y="228" font-size="17" fill="#a8d4ff" text-anchor="end">9.4%</text>
   <circle cx="377" cy="268" r="7" fill="#1d5fc2"/>
   <text x="394" y="274" font-size="18" fill="#e6f1ff">HTML</text>
-  <text x="582" y="274" font-size="17" fill="#a8d4ff" text-anchor="end">7.7%</text>
+  <text x="582" y="274" font-size="17" fill="#a8d4ff" text-anchor="end">7.6%</text>
   <circle cx="617" cy="130" r="7" fill="#62d2ff"/>
   <text x="634" y="136" font-size="18" fill="#e6f1ff">JavaScript</text>
   <text x="822" y="136" font-size="17" fill="#a8d4ff" text-anchor="end">3.8%</text>
