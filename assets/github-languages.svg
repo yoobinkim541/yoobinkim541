@@ -18,14 +18,14 @@
   <circle cx="180" cy="170" r="150" fill="url(#glow)"/>
   <circle cx="180" cy="170" r="108" stroke="#17396a" stroke-width="34"/>
   <g transform="rotate(-90 180 170)">
-    <circle cx="180" cy="170" r="108" stroke="#4ea8ff" stroke-width="34" stroke-dasharray="386.96 291.63" stroke-dashoffset="0.00"/>
-    <circle cx="180" cy="170" r="108" stroke="#2f81f7" stroke-width="34" stroke-dasharray="114.10 564.48" stroke-dashoffset="-388.96"/>
-    <circle cx="180" cy="170" r="108" stroke="#9fd0ff" stroke-width="34" stroke-dasharray="61.61 616.98" stroke-dashoffset="-505.06"/>
-    <circle cx="180" cy="170" r="108" stroke="#1d5fc2" stroke-width="34" stroke-dasharray="49.68 628.91" stroke-dashoffset="-568.67"/>
-    <circle cx="180" cy="170" r="108" stroke="#62d2ff" stroke-width="34" stroke-dasharray="23.63 654.95" stroke-dashoffset="-620.34"/>
-    <circle cx="180" cy="170" r="108" stroke="#5b7fd6" stroke-width="34" stroke-dasharray="12.01 666.58" stroke-dashoffset="-645.97"/>
-    <circle cx="180" cy="170" r="108" stroke="#c9e4ff" stroke-width="34" stroke-dasharray="6.29 672.29" stroke-dashoffset="-659.98"/>
-    <circle cx="180" cy="170" r="108" stroke="#3a6596" stroke-width="34" stroke-dasharray="8.31 670.27" stroke-dashoffset="-668.27"/>
+    <circle cx="180" cy="170" r="108" stroke="#4ea8ff" stroke-width="34" stroke-dasharray="387.07 291.51" stroke-dashoffset="0.00"/>
+    <circle cx="180" cy="170" r="108" stroke="#2f81f7" stroke-width="34" stroke-dasharray="114.05 564.53" stroke-dashoffset="-389.07"/>
+    <circle cx="180" cy="170" r="108" stroke="#9fd0ff" stroke-width="34" stroke-dasharray="61.58 617.00" stroke-dashoffset="-505.13"/>
+    <circle cx="180" cy="170" r="108" stroke="#1d5fc2" stroke-width="34" stroke-dasharray="49.66 628.93" stroke-dashoffset="-568.71"/>
+    <circle cx="180" cy="170" r="108" stroke="#62d2ff" stroke-width="34" stroke-dasharray="23.62 654.96" stroke-dashoffset="-620.36"/>
+    <circle cx="180" cy="170" r="108" stroke="#5b7fd6" stroke-width="34" stroke-dasharray="12.00 666.58" stroke-dashoffset="-645.99"/>
+    <circle cx="180" cy="170" r="108" stroke="#c9e4ff" stroke-width="34" stroke-dasharray="6.29 672.29" stroke-dashoffset="-659.99"/>
+    <circle cx="180" cy="170" r="108" stroke="#3a6596" stroke-width="34" stroke-dasharray="8.31 670.28" stroke-dashoffset="-668.28"/>
   </g>
   <circle cx="180" cy="170" r="83" stroke="#4ea8ff" stroke-opacity="0.25" stroke-dasharray="2 6"/>
   <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
