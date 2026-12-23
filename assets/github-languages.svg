@@ -18,12 +18,12 @@
   <circle cx="180" cy="170" r="150" fill="url(#glow)"/>
   <circle cx="180" cy="170" r="108" stroke="#17396a" stroke-width="34"/>
   <g transform="rotate(-90 180 170)">
-    <circle cx="180" cy="170" r="108" stroke="#4ea8ff" stroke-width="34" stroke-dasharray="382.84 295.74" stroke-dashoffset="0.00"/>
-    <circle cx="180" cy="170" r="108" stroke="#2f81f7" stroke-width="34" stroke-dasharray="119.29 559.29" stroke-dashoffset="-384.84"/>
-    <circle cx="180" cy="170" r="108" stroke="#9fd0ff" stroke-width="34" stroke-dasharray="60.89 617.69" stroke-dashoffset="-506.14"/>
-    <circle cx="180" cy="170" r="108" stroke="#1d5fc2" stroke-width="34" stroke-dasharray="49.22 629.36" stroke-dashoffset="-569.03"/>
+    <circle cx="180" cy="170" r="108" stroke="#4ea8ff" stroke-width="34" stroke-dasharray="382.87 295.72" stroke-dashoffset="0.00"/>
+    <circle cx="180" cy="170" r="108" stroke="#2f81f7" stroke-width="34" stroke-dasharray="119.28 559.30" stroke-dashoffset="-384.87"/>
+    <circle cx="180" cy="170" r="108" stroke="#9fd0ff" stroke-width="34" stroke-dasharray="60.89 617.70" stroke-dashoffset="-506.15"/>
+    <circle cx="180" cy="170" r="108" stroke="#1d5fc2" stroke-width="34" stroke-dasharray="49.22 629.37" stroke-dashoffset="-569.04"/>
     <circle cx="180" cy="170" r="108" stroke="#62d2ff" stroke-width="34" stroke-dasharray="21.25 657.33" stroke-dashoffset="-620.25"/>
-    <circle cx="180" cy="170" r="108" stroke="#5b7fd6" stroke-width="34" stroke-dasharray="11.85 666.74" stroke-dashoffset="-643.50"/>
+    <circle cx="180" cy="170" r="108" stroke="#5b7fd6" stroke-width="34" stroke-dasharray="11.85 666.74" stroke-dashoffset="-643.51"/>
     <circle cx="180" cy="170" r="108" stroke="#c9e4ff" stroke-width="34" stroke-dasharray="6.20 672.38" stroke-dashoffset="-657.35"/>
     <circle cx="180" cy="170" r="108" stroke="#3a6596" stroke-width="34" stroke-dasharray="11.03 667.55" stroke-dashoffset="-665.55"/>
   </g>
