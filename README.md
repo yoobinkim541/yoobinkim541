@@ -38,10 +38,15 @@ GitLab · GitHub 에서 ★100 이상 프로젝트에 병합된 기여가 **자�
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Projects-1-1D5FC2?style=for-the-badge" alt="projects" />
-  <img src="https://img.shields.io/badge/Merged-1-2F81F7?style=for-the-badge" alt="merged" />
+  <img src="https://img.shields.io/badge/Projects-2-1D5FC2?style=for-the-badge" alt="projects" />
+  <img src="https://img.shields.io/badge/Merged-2-2F81F7?style=for-the-badge" alt="merged" />
   <img src="https://img.shields.io/badge/GitLab-1-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
+  <img src="https://img.shields.io/badge/GitHub-1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
+
+#### <img src="https://cdn.simpleicons.org/github/8b949e" height="18" align="top" /> [stablyai/orca](https://github.com/stablyai/orca) &nbsp;<img src="https://img.shields.io/badge/%E2%98%85-207.7k-F2C94C?style=flat-square" align="top" />
+
+- 🔵 **Merged** · [fix(cli): launch the app from the profile directory, not the caller's cwd](https://github.com/stablyai/orca/pull/69705) &nbsp;<sub>`#69705` · 2026-12-23</sub>
 
 #### <img src="https://cdn.simpleicons.org/gitlab/FC6D26" height="18" align="top" /> [CalcProgrammer1/OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB) &nbsp;<img src="https://img.shields.io/badge/%E2%98%85-3.5k-F2C94C?style=flat-square" align="top" />
 
