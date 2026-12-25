@@ -44,7 +44,7 @@ GitLab · GitHub 에서 ★100 이상 프로젝트에 병합된 기여가 **자�
   <img src="https://img.shields.io/badge/GitHub-1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-#### <img src="https://cdn.simpleicons.org/github/8b949e" height="18" align="top" /> [stablyai/orca](https://github.com/stablyai/orca) &nbsp;<img src="https://img.shields.io/badge/%E2%98%85-210.6k-F2C94C?style=flat-square" align="top" />
+#### <img src="https://cdn.simpleicons.org/github/8b949e" height="18" align="top" /> [stablyai/orca](https://github.com/stablyai/orca) &nbsp;<img src="https://img.shields.io/badge/%E2%98%85-211.3k-F2C94C?style=flat-square" align="top" />
 
 - 🔵 **Merged** · [fix(cli): launch the app from the profile directory, not the caller's cwd](https://github.com/stablyai/orca/pull/69705) &nbsp;<sub>`#69705` · 2026-12-23</sub>
 
@@ -52,7 +52,7 @@ GitLab · GitHub 에서 ★100 이상 프로젝트에 병합된 기여가 **자�
 
 - 🔵 **Merged** · [Add Colorful iGame RTX 5080 Ultra W OC support](https://gitlab.com/CalcProgrammer1/OpenRGB/-/merge_requests/3705) &nbsp;<sub>`!3705` · 2026-10-05</sub>
 
-<p align="right"><sub>🤖 2026-12-24 자동 갱신 · GitLab + GitHub</sub></p>
+<p align="right"><sub>🤖 2026-12-25 자동 갱신 · GitLab + GitHub</sub></p>
 <!-- CONTRIBUTIONS:END -->
 
 ## The Proof of Growth
