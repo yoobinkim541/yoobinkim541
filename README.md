@@ -44,7 +44,7 @@ GitLab · GitHub 에서 ★100 이상 프로젝트에 병합된 기여가 **자�
   <img src="https://img.shields.io/badge/GitHub-1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-#### <img src="https://cdn.simpleicons.org/github/8b949e" height="18" align="top" /> [stablyai/orca](https://github.com/stablyai/orca) &nbsp;<img src="https://img.shields.io/badge/%E2%98%85-213.6k-F2C94C?style=flat-square" align="top" />
+#### <img src="https://cdn.simpleicons.org/github/8b949e" height="18" align="top" /> [stablyai/orca](https://github.com/stablyai/orca) &nbsp;<img src="https://img.shields.io/badge/%E2%98%85-214.4k-F2C94C?style=flat-square" align="top" />
 
 - 🔵 **Merged** · [fix(cli): launch the app from the profile directory, not the caller's cwd](https://github.com/stablyai/orca/pull/69705) &nbsp;<sub>`#69705` · 2026-12-23</sub>
 
